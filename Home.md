@@ -4,4 +4,4 @@ Probably, every commit is going to along the reference, [here](https://developer
 
 ## Sample List
 ### 1. Data Binding Layout Files ([#2](https://github.com/HoNKoT/androidDataBinding/issues/2))
-([Reference](https://developer.android.com/topic/libraries/data-binding/index.html#data_binding_layout_files)) This sample is basic rules in Data Binding. The samples are mainly put into [**honkot.androiddatabinding.sample**] package.
+([Reference](https://developer.android.com/topic/libraries/data-binding/index.html#data_binding_layout_files)) This sample is basic rules in Data Binding. The samples are mainly put into [**honkot.androiddatabinding.sample1**] package.
